@@ -1,0 +1,62 @@
+<html>
+<h1 align="center">DIKSHIKA GHARAD</h1>\
+<h2 align="center">CS25020</h2>
+<title>My Personal Time-Table</title>
+<body style="background-color: lightyellow;">
+<center>
+<table border="5" style="width:80%; height:400px; margin:auto;">
+</center>
+<tr style="background-color: lightblue;">
+<th>Day/Time</th>
+<th>7-8</th>
+<th>8-9</th>
+<th>9-10</th>
+<th>10-12:30</th>
+</tr>
+<tr>
+<th>Monday</th>
+<td bgcolor="purple">SMP</td>
+<td bgcolor="lightgreen">Chemistry</td>
+<td rowspan="6" bgcolor="green">Dinner</td>
+<td>
+<img src="SM.jpg" width="50">
+</td>
+</tr>
+<tr>
+<th>Tuesday</th>
+<td bgcolor="lightgreen">Chemistry</td>
+<td bgcolor="lightpink">maths-2</td>
+
+<td bgcolor="purple">SMP</td>
+</tr>
+<tr>
+<th>Wednesday</th>
+<td bgcolor="lightpink">maths-2</td>
+<td bgcolor="yellow">EE</td>
+
+<td bgcolor="purple">SMP</td>
+</tr>
+<tr>
+<th>Thursday</th>
+<td bgcolor="yellow">EE</td>
+<td bgcolor="lightpink">maths-2</td>
+
+<td bgcolor="purple">SMP</td>
+</tr>
+<tr>
+<th>Friday</th>
+<td bgcolor="grey">Assignment</td>
+<td bgcolor="lightpink">maths-2</td>
+
+<td bgcolor="lightred">Codetantra</td>
+</tr>
+<tr>
+<th>Saturday</th>
+<td bgcolor="orange">Brunch</td>
+<td><img src="SM.jpg" width="50"></td>
+
+<td bgcolor="lightpink">maths-2</td>
+</tr>
+
+</body>
+</html>
